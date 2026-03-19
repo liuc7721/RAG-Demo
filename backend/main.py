@@ -70,6 +70,11 @@ async def chat_with_pdf(request: QueryRequest):
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
 
+@app.post("/api/login")
+async def login():
+    # Placeholder for login logic
+    return {"message": "Login functionality to be implemented."}
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
